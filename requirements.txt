@@ -1,0 +1,8 @@
+# Práctica 5.3 · Ya vienen instaladas con el kit de la Práctica 0 (C:\IA\unidad5\.venv)
+openvino-genai>=2026.0
+pyyaml>=6.0
+scikit-learn>=1.4
+psutil>=5.9
+requests>=2.31
+pypdf>=4.0
+python-dotenv>=1.0

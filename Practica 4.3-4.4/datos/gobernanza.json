@@ -1,0 +1,7 @@
+{
+  "filtro_inyeccion": true,
+  "identidad": true,
+  "permisos_envio": true,
+  "mascara_datos": true,
+  "detenido": false
+}
